@@ -8,7 +8,7 @@
 
 - 🌱 I'm currently mastering **Advanced React, AI Model Development, and Blockchain**
 
-- 💼 **CGPA 3.94/4.00** Computer Science student with 7+ years of programming experience
+- 💼 **CGPA 3.94/4.00** Computer Science student with 7+ years of graphic designing experience
 
 - 💬 Ask me about **React, Next.js, Python, Java, C++, C#, JavaScript, Flutter, Firebase, PostgreSQL, MongoDB, Supabase, Google Apps Script, Solidity, API Development, SEO, Shopify Development**
 
