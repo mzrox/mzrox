@@ -1,17 +1,22 @@
-<h1 align="center">Muhammad Muzammil Tahir</h1>
-<h3 align="center">AI Developer & Automation Engineer</h3>
 <p align="center">
-  RAG chatbots · voice AI agents · agentic AI & MCP tools · SEO / AI-search automation · full-stack apps
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:bb9af7&height=200&section=header&text=Muhammad%20Muzammil%20Tahir&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=AI%20Developer%20%26%20Automation%20Engineer&descSize=18&descAlignY=58" alt="Muhammad Muzammil Tahir" width="100%">
 </p>
+
 <p align="center">
-  <a href="https://cv-pi-olive.vercel.app"><img src="https://img.shields.io/badge/CV-cv--pi--olive.vercel.app-0e75b6?style=flat" alt="CV"></a>
-  <a href="mailto:mztahir1234@gmail.com"><img src="https://img.shields.io/badge/Email-mztahir1234%40gmail.com-c14438?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://komarev.com/ghpvc/?username=mzrox&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views">
+  <a href="https://cv-pi-olive.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&width=560&lines=RAG+chatbots+%26+voice+AI+agents;Agentic+AI+%26+MCP+tools;SEO+%2F+AI-search+automation;Full-stack+apps%2C+end+to+end" alt="What I build">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://cv-pi-olive.vercel.app"><img src="https://img.shields.io/badge/CV-cv--pi--olive.vercel.app-7aa2f7?style=for-the-badge&logo=googledocs&logoColor=white" alt="CV"></a>
+  <a href="mailto:mztahir1234@gmail.com"><img src="https://img.shields.io/badge/Email-mztahir1234%40gmail.com-c14438?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://komarev.com/ghpvc/?username=mzrox&label=Profile%20views&color=bb9af7&style=for-the-badge" alt="Profile views">
 </p>
 
 ---
 
-### About me
+### 👋 About me
 
 - 🤖 I build **production AI systems for US-based clients**: LLM chatbots, real-time voice agents and SEO / AI-search automation platforms.
 - 🧠 Hands-on with **RAG, agentic AI workflows and MCP tool integrations**, with both cloud LLM APIs and **local models running on-device** (Ollama).
@@ -74,6 +79,29 @@ Meta · IBM (×3) · UC San Diego (×3) · University of Illinois · University 
 
 ### 🧰 Tech stack
 
+<p align="center">
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI">
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain">
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama">
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face">
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n">
+  <img src="https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white" alt="Zapier">
+  <img src="https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white" alt="Twilio">
+  <img src="https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify">
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,php,cpp,cs,java,dart&theme=dark" alt="Languages"><br>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,nestjs,flask,express,flutter,qt,tailwind,threejs&theme=dark" alt="Frameworks"><br>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,firebase,supabase,prisma,docker,nginx,linux,github&theme=dark" alt="Data and DevOps"><br>
+  <img src="https://skillicons.dev/icons?i=pytorch,sklearn,wordpress&theme=dark" alt="ML and web">
+</p>
+
+<details>
+<summary><b>Full list</b></summary>
+<br>
+
 - **AI & LLMs:** GPT-4 / GPT-4o · Gemini · RAG · LangChain · LangGraph · CrewAI · MCP · function calling · embeddings · Pinecone · Chroma · pgvector · prompt engineering
 - **Local models & ML:** Ollama · Qwen · Hugging Face · DistilBERT · sentence-transformers · PyTorch · scikit-learn · pandas
 - **Voice & automation:** Retell · ElevenLabs · Deepgram · Whisper · Kokoro / Piper · Twilio · n8n · GoHighLevel · Zapier · Make.com
@@ -82,19 +110,20 @@ Meta · IBM (×3) · UC San Diego (×3) · University of Illinois · University 
 - **Data & DevOps:** PostgreSQL · MySQL · MongoDB · SQLite · Firebase · Supabase · Prisma · Docker · Nginx · Linux · GitHub
 - **Web & e-commerce:** Shopify (Liquid) · WordPress · WooCommerce · Elementor · ACF Pro · SEO · GEO
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React">
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js">
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI">
-<img src="https://img.shields.io/badge/Qt-41CD52?style=flat&logo=qt&logoColor=white" alt="Qt">
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white" alt="n8n">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker">
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/Shopify-7AB55C?style=flat&logo=shopify&logoColor=white" alt="Shopify">
-<img src="https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white" alt="WordPress">
-<img src="https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white" alt="Ollama">
+</details>
+
+---
+
+### 📈 GitHub activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mzrox&theme=tokyonight&hide_border=true&background=00000000" alt="GitHub streak">
 </p>
 
-<p><img src="https://github-readme-stats.vercel.app/api/top-langs?username=mzrox&show_icons=true&locale=en&layout=compact" alt="Top languages"></p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mzrox&theme=tokyo-night&hide_border=true&bg_color=00000000&area=true" alt="Contribution graph" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,100:7aa2f7&height=110&section=footer" alt="" width="100%">
+</p>
