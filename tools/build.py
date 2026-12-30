@@ -125,7 +125,7 @@ def header():
           f'<animate attributeName="opacity" values="0.75;1;0.75" dur="6s" repeatCount="indefinite"/></rect>')
     # waveform (voice AI), right side
     random.seed(7)
-    cx, cy, n, bw, gap = 1060, 262, 34, 9, 7
+    cx, cy, n, bw, gap = 1070, 250, 29, 10, 7
     s.add('<g mask="url(#wm)">')
     for i in range(n):
         x = cx + i * (bw + gap)
@@ -145,16 +145,16 @@ def header():
 
     L = x0 + 72
     # status line
-    s.add(f'<circle cx="{L + 6}" cy="{y0 + 78}" r="6" fill="{ACC}"><animate attributeName="opacity" values="1;0.35;1" '
+    s.add(f'<circle cx="{L + 7}" cy="{y0 + 78}" r="7" fill="{ACC}"><animate attributeName="opacity" values="1;0.35;1" '
           f'dur="2.4s" repeatCount="indefinite"/></circle>')
-    s.text(L + 24, y0 + 84, "mzrox  ·  building AI systems", "mono", 19, INK3)
-    s.text(L - 4, y0 + 176, "Muhammad Muzammil Tahir", "disp", 74, INK, extra='letter-spacing="-1.5"')
-    s.text(L, y0 + 228, "AI Developer & Automation Engineer", "sans5", 30, INK2)
+    s.text(L + 26, y0 + 86, "mzrox  ·  building AI systems", "mono", 24, INK3)
+    s.text(L - 4, y0 + 182, "Muhammad Muzammil Tahir", "disp", 76, INK, extra='letter-spacing="-1.5"')
+    s.text(L, y0 + 240, "AI Developer & Automation Engineer", "sans5", 36, INK2)
 
     # typing line
     lines = ["building RAG chatbots for real businesses", "shipping real-time voice AI agents",
              "wiring agentic AI workflows & MCP tools", "automating SEO & AI-search (GEO)", "running LLMs on-device"]
-    size, ty = 24, y0 + 304
+    size, ty = 30, y0 + 318
     cw = 0.6 * size
     px = L + width("mono", "$ ", size)
     s.text(L, ty, "$", "mono7", size, ACC)
@@ -173,21 +173,21 @@ def header():
     for i, ln in enumerate(lines):
         vals = ";".join(f"{(k * cw if li == i else 0):.1f}" for _, li, k in steps) + ";0"
         base = len(ln) * cw if i == 0 else 0
-        defs += f'<clipPath id="t{i}"><rect x="{px}" y="{ty - 30}" height="44" width="{base:.1f}"><animate attributeName="width" ' \
+        defs += f'<clipPath id="t{i}"><rect x="{px}" y="{ty - 34}" height="50" width="{base:.1f}"><animate attributeName="width" ' \
                 f'values="{vals}" keyTimes="{kt}" dur="{T:.2f}s" repeatCount="indefinite" calcMode="discrete"/></rect></clipPath>'
         s.add(f'<g clip-path="url(#t{i})">')
         s.text(px, ty, ln, "mono", size, INK)
         s.add('</g>')
     xs = ";".join(f"{px + k * cw:.1f}" for _, _, k in steps) + f";{px:.1f}"
-    s.add(f'<rect x="{px}" y="{ty - 21}" width="12" height="27" rx="2" fill="{ACC}">'
+    s.add(f'<rect x="{px}" y="{ty - 25}" width="15" height="33" rx="2" fill="{ACC}">'
           f'<animate attributeName="x" values="{xs}" keyTimes="{kt}" dur="{T:.2f}s" repeatCount="indefinite" calcMode="discrete"/>'
           f'<animate attributeName="opacity" values="1;1;0.15;0.15" keyTimes="0;0.5;0.55;1" dur="1s" repeatCount="indefinite"/></rect>')
 
     # chips
-    cx2, cy2 = L, y0 + 360
-    cx2 += chip(s, cx2, cy2, "Gold Medalist · BS Computer Science · 3.94", "sans5", 17, dot=GOLD, ink=INK, h=40, pad=18) + 12
-    cx2 += chip(s, cx2, cy2, "RAG · Voice AI · Agents · MCP", "sans5", 17, ink=INK2, h=40, pad=18) + 12
-    chip(s, cx2, cy2, "Lahore, PK", "sans5", 17, ink=INK2, h=40, pad=18)
+    cx2, cy2 = L, y0 + 372
+    cx2 += chip(s, cx2, cy2, "Gold Medalist · BSCS · 3.94", "sans5", 24, dot=GOLD, ink=INK, h=52, pad=22) + 14
+    cx2 += chip(s, cx2, cy2, "RAG · Voice AI · Agents", "sans5", 24, ink=INK2, h=52, pad=22) + 14
+    chip(s, cx2, cy2, "Lahore, PK", "sans5", 24, ink=INK2, h=52, pad=22)
     s.save("header.svg", defs)
 
 
@@ -195,13 +195,13 @@ def header():
 # about: a terminal session whose lines appear one by one
 # ═════════════════════════════════════════════════════════════════════════════
 def about():
-    rows = [("Builds production AI for US-based clients:", " chatbots, voice agents, SEO & AI-search automation"),
-            ("RAG, agentic workflows and MCP tools,", " with cloud LLM APIs and local models on-device"),
-            ("Owns projects end to end:", " requirements → architecture → code → deploy → client"),
-            ("Gold Medalist, BS Computer Science,", " Riphah International University · CGPA 3.94 / 4.00"),
-            ("Guest speaker, Riphah AI Community:", " “AI Agents and Automation” · Aug 2026"),
+    rows = [("Production AI for US clients:", " chatbots, voice agents, SEO & AI-search"),
+            ("RAG, agents and MCP tools,", " on cloud LLMs and local models on-device"),
+            ("Owns projects end to end:", " requirements → code → deploy → client"),
+            ("Gold Medalist, BS Computer Science,", " Riphah · CGPA 3.94 / 4.00"),
+            ("Guest speaker, Riphah AI Community:", " “AI Agents and Automation”, Aug 2026"),
             ("Graphic designer & video editor", " since 2017")]
-    W, lh = 1600, 50
+    W, lh = 1600, 62
     H = 2 * M + 130 + (len(rows) + 1) * lh + 60
     s = SVG(W, H)
     x0, y0, w, h = M, M, W - 2 * M, H - 2 * M
@@ -209,22 +209,22 @@ def about():
     s.add(f'<line x1="{x0}" y1="{y0 + 64}" x2="{x0 + w}" y2="{y0 + 64}" stroke="{LINE}"/>')
     for i, c in enumerate(("rgba(255,255,255,0.16)",) * 3):
         s.add(f'<circle cx="{x0 + 36 + i * 22}" cy="{y0 + 32}" r="6" fill="{c}"/>')
-    s.text(x0 + w / 2, y0 + 39, "about.md", "mono", 17, INK3, "middle")
-    L, y = x0 + 48, y0 + 122
-    s.text(L, y, "mzrox", "mono7", 22, ACC)
-    s.text(L + width("mono7", "mzrox", 22) + 13, y, "~ $", "mono", 22, INK3)
-    s.text(L + width("mono7", "mzrox", 22) + width("mono", " ~ $ ", 22), y, "cat about.md", "mono", 22, INK)
-    y += 22
+    s.text(x0 + w / 2, y0 + 41, "about.md", "mono", 22, INK3, "middle")
+    L, y = x0 + 52, y0 + 128
+    s.text(L, y, "mzrox", "mono7", 28, ACC)
+    s.text(L + width("mono7", "mzrox", 28) + 16, y, "~ $", "mono", 28, INK3)
+    s.text(L + width("mono7", "mzrox", 28) + width("mono", " ~ $ ", 28), y, "cat about.md", "mono", 28, INK)
+    y += 26
     for i, (a, b) in enumerate(rows):
         y += lh
-        s.text(L, y, "▸", "mono", 22, ACC)
-        s.text(L + 36, y, a, "sans6", 24, INK)
-        s.text(L + 36 + width("sans6", a, 24) + 7, y, b.strip(), "sans", 24, INK2)
+        s.text(L, y, "▸", "mono", 28, ACC)
+        s.text(L + 42, y, a, "sans6", 30, INK)
+        s.text(L + 42 + width("sans6", a, 30) + 9, y, b.strip(), "sans", 30, INK2)
     y += lh
-    s.text(L, y, "mzrox", "mono7", 22, ACC)
-    s.text(L + width("mono7", "mzrox", 22) + 13, y, "~ $", "mono", 22, INK3)
-    cx = L + width("mono7", "mzrox", 22) + width("mono", " ~ $ ", 22)
-    s.add(f'<rect x="{cx:.1f}" y="{y - 20}" width="12" height="26" rx="2" fill="{ACC}"><animate attributeName="opacity" '
+    s.text(L, y, "mzrox", "mono7", 28, ACC)
+    s.text(L + width("mono7", "mzrox", 28) + 16, y, "~ $", "mono", 28, INK3)
+    cx = L + width("mono7", "mzrox", 28) + width("mono", " ~ $ ", 28)
+    s.add(f'<rect x="{cx:.1f}" y="{y - 25}" width="15" height="32" rx="2" fill="{ACC}"><animate attributeName="opacity" '
           f'values="1;1;0.1;0.1" keyTimes="0;0.5;0.55;1" dur="1.1s" repeatCount="indefinite"/></rect>')
     s.save("about.svg")
 
@@ -233,8 +233,8 @@ def about():
 # project cards (two per row, linked from the README)
 # ═════════════════════════════════════════════════════════════════════════════
 PROJECTS = [
-    ("cobra-command", "COBRA Command", "Private on-device command centre for Linux: a local AI agent with a selectable head model and teams of agents, browser and desktop automation, voice, clients & payments, encrypted locker.", ["Python", "PySide6/QML", "Ollama"], "flagship"),
-    ("covertor", "Covertor", "Self-hosted file converter for video, audio, images, documents, data, ebooks and fonts. Chains FFmpeg, ImageMagick and LibreOffice behind a web UI and HTTP API.", ["Node.js", "Docker", "FFmpeg"], ""),
+    ("cobra-command", "COBRA Command", "On-device command centre for Linux: a local AI agent with teams of agents, browser and desktop control, voice and an encrypted locker.", ["Python", "PySide6/QML", "Ollama"], "flagship"),
+    ("covertor", "Covertor", "Self-hosted converter for video, audio, images, documents and ebooks. Chains FFmpeg, ImageMagick and LibreOffice behind a web UI.", ["Node.js", "Docker", "FFmpeg"], ""),
     ("fyp-management-portal", "FYP Management Portal", "Final-year-project system with student, supervisor and manager dashboards. My BSCS final year project.", ["Next.js", "Django", "PostgreSQL"], "final year project"),
     ("agentic-ai-fyp", "Agentic AI Chatbot", "Supervisors and managers ask the portal's database questions in plain language; the agent picks tools and queries.", ["Python", "FastAPI", "LLM tools"], ""),
     ("Market_Annalysis", "Market Analysis", "Scores the market potential of project proposals with DistilBERT and live news signals.", ["Python", "DistilBERT", "React"], ""),
@@ -249,7 +249,7 @@ PROJECTS = [
 
 
 def project(slug, name, desc, tags, badge):
-    W, H = 800, 320
+    W, H = 800, 400
     s = SVG(W, H)
     x0, y0, w, h = M, M, W - 2 * M, H - 2 * M
     card(s, x0, y0, w, h, 26)
@@ -260,16 +260,17 @@ def project(slug, name, desc, tags, badge):
     else:
         defs = ""
     L = x0 + 40
-    s.text(L, y0 + 66, name, "sans7", 32, INK, extra='letter-spacing="-0.4"')
+    s.text(L, y0 + 72, name, "sans7", 40, INK, extra='letter-spacing="-0.5"')
     if badge:
-        bx = L + width("sans7", name, 32) + 16
-        chip(s, bx, y0 + 40, badge, "mono", 14, dot=ACC, ink=INK, h=32, pad=12)
-    s.text(x0 + w - 40, y0 + 66, "↗", "sans6", 28, INK3, "end")
-    for i, ln in enumerate(wrap("sans", desc, 21, w - 80)[:3]):
-        s.text(L, y0 + 112 + i * 32, ln, "sans", 21, INK2)
+        bx = L + width("sans7", name, 40) + 16
+        if bx + width("mono", badge, 19) + 60 < x0 + w - 70:
+            chip(s, bx, y0 + 40, badge, "mono", 19, dot=ACC, ink=INK, h=40, pad=14)
+    s.text(x0 + w - 40, y0 + 72, "↗", "sans6", 36, INK3, "end")
+    for i, ln in enumerate(wrap("sans", desc, 28, w - 80)[:4]):
+        s.text(L, y0 + 128 + i * 40, ln, "sans", 28, INK2)
     tx = L
     for tg in tags:
-        tx += chip(s, tx, y0 + h - 64, tg, "mono", 15, h=32, pad=13) + 10
+        tx += chip(s, tx, y0 + h - 76, tg, "mono", 22, h=44, pad=16) + 12
     s.save(f"p-{slug.lower()}.svg", defs)
 
 
@@ -287,7 +288,7 @@ WORK = [("RAG chatbot SaaS", "GPT-4 answers, lead-qualifying intents, HubSpot & 
 
 
 def work():
-    W, cols, th, gap = 1600, 2, 176, 44
+    W, cols, th, gap = 1600, 2, 236, 44
     rows = math.ceil(len(WORK) / cols)
     H = 2 * M + rows * th + (rows - 1) * gap
     s = SVG(W, H)
@@ -296,10 +297,10 @@ def work():
         x = M + (i % cols) * (tw + gap)
         y = M + (i // cols) * (th + gap)
         card(s, x, y, tw, th, 24)
-        s.add(f'<rect x="{x + 34}" y="{y + 38}" width="6" height="26" rx="3" fill="{ACC}"/>')
-        s.text(x + 56, y + 60, t, "sans7", 26, INK)
-        for j, ln in enumerate(wrap("sans", d, 19, tw - 90)[:2]):
-            s.text(x + 56, y + 100 + j * 28, ln, "sans", 19, INK2)
+        s.add(f'<rect x="{x + 34}" y="{y + 40}" width="7" height="34" rx="3.5" fill="{ACC}"/>')
+        s.text(x + 60, y + 68, t, "sans7", 33, INK)
+        for j, ln in enumerate(wrap("sans", d, 27, tw - 100)[:3]):
+            s.text(x + 60, y + 118 + j * 37, ln, "sans", 27, INK2)
     s.save("work.svg")
 
 
@@ -314,33 +315,34 @@ EXP = [("Sep 2025 – now", "AI Developer & Automation Engineer", "WESOLVD", Tru
 
 
 def experience():
-    W, rh = 1600, 78
-    H = 2 * M + 70 + len(EXP) * rh + 210
+    W, rh = 1600, 92
+    H = 2 * M + 80 + len(EXP) * rh + 250
     s = SVG(W, H)
     x0, y0, w, h = M, M, W - 2 * M, H - 2 * M
     card(s, x0, y0, w, h, 30)
     L = x0 + 56
-    s.text(L, y0 + 66, "Experience", "sans7", 28, INK)
-    lx = L + 250
-    top, bot = y0 + 112, y0 + 112 + (len(EXP) - 1) * rh
+    s.text(L, y0 + 70, "Experience", "sans7", 34, INK)
+    lx = L + 300
+    top, bot = y0 + 130, y0 + 112 + (len(EXP) - 1) * rh
     s.add(f'<line x1="{lx}" y1="{top}" x2="{lx}" y2="{bot}" stroke="rgba(255,255,255,0.12)" stroke-width="2"/>')
     for i, (when, role, org, now) in enumerate(EXP):
         y = top + i * rh
-        s.text(L, y + 8, when, "mono", 18, INK3)
+        s.text(L, y + 9, when, "mono", 24, INK3)
         if now:
             s.add(f'<circle cx="{lx}" cy="{y}" r="13" fill="{ACC}" opacity="0.25"><animate attributeName="r" values="9;16;9" '
                   f'dur="2.4s" repeatCount="indefinite"/></circle>')
         s.add(f'<circle cx="{lx}" cy="{y}" r="7" fill="{ACC if now else BG}" stroke="{ACC if now else INK3}" stroke-width="2.5"/>')
-        s.text(lx + 36, y + 9, role, "sans6", 25, INK)
-        s.text(lx + 36 + width("sans6", role, 25) + 16, y + 9, org, "sans", 23, INK2)
-    yb = bot + 66
+        s.text(lx + 40, y + 11, role, "sans6", 31, INK)
+        s.text(lx + 40 + width("sans6", role, 31) + 18, y + 11, org, "sans", 29, INK2)
+    yb = bot + 74
     s.add(f'<line x1="{L}" y1="{yb}" x2="{x0 + w - 56}" y2="{yb}" stroke="{LINE}"/>')
-    s.text(L, yb + 62, "Education", "sans7", 28, INK)
-    s.text(lx + 36, yb + 52, "BS Computer Science · Riphah International University · 2022 – 2025", "sans6", 24, INK)
-    cx = lx + 36
-    cx += chip(s, cx, yb + 76, "Gold Medalist", "sans6", 18, dot=GOLD, ink=INK, h=38, pad=16) + 12
-    cx += chip(s, cx, yb + 76, "CGPA 3.94 / 4.00", "sans5", 18, ink=INK2, h=38, pad=16) + 12
-    chip(s, cx, yb + 76, "15 Coursera certificates", "sans5", 18, ink=INK2, h=38, pad=16)
+    s.text(L, yb + 70, "Education", "sans7", 34, INK)
+    s.text(lx + 40, yb + 64, "BS Computer Science · Riphah International University", "sans6", 31, INK)
+    s.text(lx + 40, yb + 106, "2022 – 2025", "mono", 24, INK3)
+    cx = lx + 40
+    cx += chip(s, cx, yb + 130, "Gold Medalist", "sans6", 24, dot=GOLD, ink=INK, h=50, pad=20) + 14
+    cx += chip(s, cx, yb + 130, "CGPA 3.94 / 4.00", "sans5", 24, ink=INK2, h=50, pad=20) + 14
+    chip(s, cx, yb + 130, "15 Coursera certificates", "sans5", 24, ink=INK2, h=50, pad=20)
     s.save("experience.svg")
 
 
@@ -360,14 +362,14 @@ def stack():
     W = 1600
     s = SVG(W, 10)
     x0 = M
-    L, lab_w, maxx, ch, gapx, gapy = x0 + 56, 280, W - M - 56, 40, 10, 12
+    L, lab_w, maxx, ch, gapx, gapy = x0 + 56, 300, W - M - 56, 50, 12, 14
     y = M + 56
     rows = []
     for label, items in STACK:
         x, line = L + lab_w, 0
         pos = []
         for it in items:
-            w = width("sans5", it, 18) + 32
+            w = width("sans5", it, 24) + 40
             if x + w > maxx:
                 x, line = L + lab_w, line + 1
             pos.append((x, line, it)); x += w + gapx
@@ -376,9 +378,9 @@ def stack():
     s.h = total + 2 * M
     card(s, x0, M, W - 2 * M, total, 30)
     for k, (label, pos, n) in enumerate(rows):
-        s.text(L, y + 26, label, "mono", 18, ACC if k == 0 else INK3)
+        s.text(L, y + 33, label, "mono", 23, ACC if k == 0 else INK3)
         for x, line, it in pos:
-            chip(s, x, y + line * (ch + gapy), it, "sans5", 18, ink=INK, h=ch, pad=16)
+            chip(s, x, y + line * (ch + gapy), it, "sans5", 24, ink=INK, h=ch, pad=20)
         y += n * (ch + gapy) + 22
     s.save("stack.svg")
 
@@ -387,12 +389,12 @@ def stack():
 # small pieces: section titles, buttons, footer
 # ═════════════════════════════════════════════════════════════════════════════
 def title(name, label, sub):
-    W, H = 1600, 120
+    W, H = 1600, 140
     s = SVG(W, H)
-    s.text(M + 8, 78, "#", "mono7", 34, ACC)
-    s.text(M + 44, 78, label, "sans7", 40, "#8f8f99", extra='letter-spacing="-0.6"')
+    s.text(M + 8, 92, "#", "mono7", 44, ACC)
+    s.text(M + 56, 92, label, "sans7", 52, "#8f8f99", extra='letter-spacing="-0.8"')
     if sub:
-        s.text(M + 52 + width("sans7", label, 40) + 14, 78, sub, "mono", 22, "#8f8f99")
+        s.text(M + 66 + width("sans7", label, 52) + 16, 92, sub, "mono", 28, "#8f8f99")
     s.save(f"t-{name}.svg")
 
 
@@ -411,7 +413,7 @@ def footer():
     W, H = 1600, 110
     s = SVG(W, H)
     s.add(f'<line x1="{M}" y1="30" x2="{W - M}" y2="30" stroke="rgba(127,127,140,0.35)"/>')
-    s.text(W / 2, 80, "mzrox  ·  Muhammad Muzammil Tahir  ·  2026", "mono", 19, "#8f8f99", "middle")
+    s.text(W / 2, 84, "mzrox  ·  Muhammad Muzammil Tahir  ·  2026", "mono", 26, "#8f8f99", "middle")
     s.save("footer.svg")
 
 
